@@ -516,8 +516,8 @@ ctest --test-dir build-tests --output-on-failure
 The test suite covers components including:
 
 - Controller mapping.
-- Device configuration.
 - Report queue behavior.
+- HID button mapping and input validation.
 
 Native unit tests do not replace physical hardware integration testing.
 

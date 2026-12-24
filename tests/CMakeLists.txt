@@ -27,3 +27,14 @@ target_include_directories(testControllerMapping PRIVATE
 )
 
 add_test(NAME ControllerMapping COMMAND testControllerMapping)
+
+add_executable(testHidUtils
+    unit/testHidUtils.cpp
+    ../src/detail/hidUtils.cpp
+)
+
+target_include_directories(testHidUtils PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/../include
+)
+
+add_test(NAME HidUtils COMMAND testHidUtils)
