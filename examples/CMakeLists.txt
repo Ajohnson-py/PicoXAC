@@ -1,0 +1,2 @@
+add_subdirectory(ButtonTest)
+add_subdirectory(JoystickTest)
