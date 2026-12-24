@@ -58,15 +58,13 @@ encapsulates these responsibilities in a single library.
 Clone the repository into your project's `lib` directory:
 
 ```bash
-git clone --recurse-submodules \
-    https://github.com/Ajohnson-py/PicoXAC.git lib/PicoXAC
+git clone --recurse-submodules https://github.com/Ajohnson-py/PicoXAC.git lib/PicoXAC
 ```
 
 Alternatively, add it as a Git submodule:
 
 ```bash
-git submodule add \
-    https://github.com/Ajohnson-py/PicoXAC.git lib/PicoXAC
+git submodule add https://github.com/Ajohnson-py/PicoXAC.git lib/PicoXAC
 ```
 
 ### 2. Configure CMake
@@ -466,7 +464,7 @@ PicoXAC/
 │   ├── detail/
 │   ├── usb/
 │   ├── controllerMapping.cpp
-│   ├── device_config.cpp
+│   ├── deviceConfig.cpp
 │   └── inputController.cpp
 ├── examples/
 │   ├── ButtonTest/
